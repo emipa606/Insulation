@@ -3,4 +3,55 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="Insulation/Insulation.csproj" />
+  <Folder Name="/.github/">
+    <File Path="../.github/copilot-instructions.md" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Doors/">
+    <File Path="../1.7/Defs/Doors/Defs_INSDoor_0Base.xml" />
+    <File Path="../1.7/Defs/Doors/Defs_INSDoor_1Biomass.xml" />
+    <File Path="../1.7/Defs/Doors/Defs_INSDoor_2Fibre.xml" />
+    <File Path="../1.7/Defs/Doors/Defs_INSDoor_3Polymer.xml" />
+    <File Path="../1.7/Defs/Doors/Defs_INSDoor_4Hyper.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Research/">
+    <File Path="../1.7/Defs/Research/Defs_Research_Insulation.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Walls/">
+    <File Path="../1.7/Defs/Walls/Defs_INSWall_0Base.xml" />
+    <File Path="../1.7/Defs/Walls/Defs_INSWall_1Biomass.xml" />
+    <File Path="../1.7/Defs/Walls/Defs_INSWall_2Fibre.xml" />
+    <File Path="../1.7/Defs/Walls/Defs_INSWall_3Polymer.xml" />
+    <File Path="../1.7/Defs/Walls/Defs_INSWall_4Hyper.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/Patches_AY.xml" />
+    <File Path="../1.7/Patches/Patches_CE.xml" />
+    <File Path="../1.7/Patches/Patches_Doors_Expanded.xml" />
+    <File Path="../1.7/Patches/Patches_FertileFields.xml" />
+    <File Path="../1.7/Patches/Patches_Linkable_Doors.xml" />
+    <File Path="../1.7/Patches/Patches_LWM_Deep_Storage.xml" />
+    <File Path="../1.7/Patches/Patches_MS.xml" />
+    <File Path="../1.7/Patches/Patches_Open_The_Windows.xml" />
+    <File Path="../1.7/Patches/Patches_RF_Concrete.xml" />
+    <File Path="../1.7/Patches/Patches_RFF.xml" />
+    <File Path="../1.7/Patches/Patches_RimeFeller.xml" />
+    <File Path="../1.7/Patches/Patches_RimPlas.xml" />
+    <File Path="../1.7/Patches/Patches_Secret_Passage_Doors.xml" />
+    <File Path="../1.7/Patches/Patches_SOS2.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Generic/">
+    <File Path="../1.7/Defs/Generic/Defs_Generic.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Materials/">
+    <File Path="../1.7/Defs/Materials/Defs_INSSlab_Biomass.xml" />
+    <File Path="../1.7/Defs/Materials/Defs_INSSlab_Fibre.xml" />
+    <File Path="../1.7/Defs/Materials/Defs_INSSlab_Hyper.xml" />
+    <File Path="../1.7/Defs/Materials/Defs_INSSlab_Polymer.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/SettingsData.xml" />
+  </Folder>
 </Solution>

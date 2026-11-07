@@ -4,7 +4,7 @@ using Verse;
 namespace Insulation;
 
 [HarmonyPatch(typeof(GenTemperature), nameof(GenTemperature.EqualizeTemperaturesThroughBuilding))]
-public class GenTemperature_EqualizeTemperaturesThroughBuilding
+public static class GenTemperature_EqualizeTemperaturesThroughBuilding
 {
     public static void Prefix(Building b, ref float rate)
     {

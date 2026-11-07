@@ -5,7 +5,7 @@ using Verse;
 
 namespace Insulation;
 
-public class InsulateUtility
+public static class InsulateUtility
 {
     private static Dictionary<Room, float> CachedRoomWallRates;
     private static Dictionary<Room, float> CachedRoomThinRates;
@@ -151,13 +151,7 @@ public class InsulateUtility
 
         var AvgWallRate = 1f;
         var map = roomToCheck.Map;
-        if (map == null || roomToCheck.UsesOutdoorTemperature)
-        {
-            CachedRoomWallRates[roomToCheck] = AvgWallRate;
-            return AvgWallRate;
-        }
-
-        if (roomToCheck.IsDoorway)
+        if (map == null || roomToCheck.UsesOutdoorTemperature || roomToCheck.IsDoorway)
         {
             CachedRoomWallRates[roomToCheck] = AvgWallRate;
             return AvgWallRate;

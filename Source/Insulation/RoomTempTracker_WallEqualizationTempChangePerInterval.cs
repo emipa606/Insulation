@@ -4,7 +4,7 @@ using Verse;
 namespace Insulation;
 
 [HarmonyPatch(typeof(RoomTempTracker), "WallEqualizationTempChangePerInterval")]
-public class RoomTempTracker_WallEqualizationTempChangePerInterval
+public static class RoomTempTracker_WallEqualizationTempChangePerInterval
 {
     public static void Postfix(ref float __result, Room ___room)
     {
